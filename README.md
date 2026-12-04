@@ -137,18 +137,14 @@ bundle install
 ```
 
 ### Running the Local Portfolio Server
-Then, to run the server you run the `jekyll serve` command:
+Then, to run the server with image and page links working from the local root URL, run:
 ```bash
-bundle exec jekyll serve
+bundle exec jekyll serve --baseurl ""
 ```
 
-Note that many updates to your code are automatically reloaded into the web server. However, some changes, notably to `_config.yml` require a restart of the jekyll server.
+Open the server address shown by Jekyll, usually `http://127.0.0.1:4000/`. The VS Code task applies the same local base URL override. This does not change the `baseurl` used when publishing to GitHub Pages.
 
-You can access the site at the URL shown by the `serve` command. It looks something like this:
-```python
-    Server address: http://127.0.0.1:4000/
-  Server running... press ctrl-c to stop.
-```
+Note that many updates to your code are automatically reloaded into the web server. However, some changes, notably to `_config.yml`, require a restart of the Jekyll server.
 
 ---
 
