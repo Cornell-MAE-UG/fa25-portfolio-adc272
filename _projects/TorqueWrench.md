@@ -96,8 +96,7 @@ I'd need to learn the calibration and accuracy standards for torque wrenches, ho
 you go about acquiring the requisite knowledge and skills and where might you find needed information?
 I would use formal databases like Granta or talk to experienced engineers/machinists, and tear down existing torque wrenches. I'd also build and test prototypes, since hands-on testing shows things calculations can't.
 
-4. As you consider the above questions, why do you think that lifelong learning is es-
-sential for engineers? How do you envision yourself approaching continuous learning
+4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
 Lifelong learning is important because tools, materials, and regulations constantly change. What I learn in school isn't necessarily all encompassing but learning the way to learn and adapt is important. I plan to keep learning in small steps and take on projects that challenge my problem solvign skills. I want to be able to find mentors and peers that can help me discuss, learn and work together to solve more problems.
 
