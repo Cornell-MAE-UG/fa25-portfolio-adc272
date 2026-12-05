@@ -44,12 +44,16 @@ The FEM deflection (0.4667 in) is about 11% higher than the hand calculation (0.
 
 ---
 ---
+
 **Improved Design**
 <b>Images of CAD model </b>
 ![CAD Dimensions]({{ "/assets/images/totCAD.png" | relative_url }}){: .center width="80%"}
 <br>
 ![CAD Dimensions]({{ "/assets/images/dimF.png" | relative_url }}){: .center width="80%"}
-L = 24 in; h = 0.55 in; b = 0.70 in;    
+
+L = 28 in
+h = 0.60 in
+b = 0.75 in;    
 
 Material used: 6061-Aluminum
 Relevant Mechanical properties:
@@ -73,6 +77,7 @@ Maximum normal stress: 64.619 psi
 Load point deflection: 1.4075 in
 
 <b>Design</b>
+
 Weight: 1.23 lbs (Light)
 Cost: $1.69 (Unit Price is Cheap)
 Recyclability: Good (Recycle + Functional Recycle)
