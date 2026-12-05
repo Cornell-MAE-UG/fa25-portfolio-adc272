@@ -25,7 +25,6 @@ growth or fatigue (fully reversed torque of T = ±600 in-lbf for 105 cycles)
 
 ![MATLAB worksheet displaying handwritten-style equations and numerical calculations for maximum normal stress and load-point deflection of a torque wrench]({{ "/assets/images/MatMatlabHandCalcMat.png" | relative_url }}){: .center width="80%" }
 
---- 
 <b>FEM Baseline Model</b>
 
 ![ANSYS baseline model of a torque wrench in a neutral analysis workspace, with a blue-to-red color contour plot showing normal stress across the wrench]({{ "/assets/images/normStressTorque.png" | relative_url }}){: .center width="80%" }
@@ -34,19 +33,21 @@ growth or fatigue (fully reversed torque of T = ±600 in-lbf for 105 cycles)
 
 --- 
 <b>Analysis</b>
-1. How do the FEM and hand calculated maximum normal stresses compare? If they
+1 ) How do the FEM and hand calculated maximum normal stresses compare? If they
 differ significantly, why?
 
 The FEM peak stress (96.2 ksi in tension, −81.3 ksi in compression) is much higher than the hand calculation (35.56 ksi) because of the stress concentration at the drive/bar junction, which beam theory doesn't capture, while the bending stress away from the junction agrees with the hand value.
 
-2. How do the FEM and hand calculated displacements compare? If they differ, why?
+2 )How do the FEM and hand calculated displacements compare? If they differ, why?
 
 The FEM deflection (0.4667 in) is about 11% higher than the hand calculation (0.421 in) because the FEM includes the flexibility of the drive and the bar root, while the hand calc assumes a perfectly rigid clamp at the root of an ideal cantilever.
 
 ---
+---
 **Improved Design**
 <b>Images of CAD model </b>
 ![CAD Dimensions]({{ "/assets/images/totCAD.png" | relative_url }}){: .center width="80%"}
+<br>
 ![CAD Dimensions]({{ "/assets/images/dimF.png" | relative_url }}){: .center width="80%"}
 L = 24 in; h = 0.55 in; b = 0.70 in;    
 
@@ -67,6 +68,7 @@ Relevant Mechanical properties:
 ![ANSYS final displacement contour plot comparing a deformed torque wrench in blue-to-red color with the outlined undeformed wrench shape against a neutral model background]({{ "/assets/images/totDefTorqueF.png" | relative_url }}){: .center width="80%" }
 
 <b>Summary of the results from FEM calculation </b>
+
 Maximum normal stress: 64.619 psi
 Load point deflection: 1.4075 in
 
@@ -79,10 +81,10 @@ Corrosion Resistance: Good (Granta says Not Susceptible)
 
 ![Hand Calc]({{ "/assets/images/TestPassedF.png" | relative_url }}){: .center width="80%" }
 
-
+---
 ---
 <b>Reflection</b>
-1. What other environmental, economic, safety or aesthetic factors would you consider in
+1 ) What other environmental, economic, safety or aesthetic factors would you consider in
 a design that you were going to manufacture and sell?
 
 I'd consider some factors like:
@@ -90,18 +92,18 @@ I'd consider some factors like:
 - mass manufacturing cost at volume
 - safety if it fails or is over-tightened, and how it feels and looks in the hand
 
-2. What additional information, knowledge and skills would you need to acquire to fully
+2 ) What additional information, knowledge and skills would you need to acquire to fully
 design, cost and manufacture such a torque wrench?
 
 I'd need to learn the calibration and accuracy standards for torque wrenches, how to manufacture and finish the parts, how to cost them at volume, and how to test the wrench for fatigue and accuracy in real use.
 
 
-3. Beyond Google searching and AI queries, and if your job depended on it, how would
+3 ) Beyond Google searching and AI queries, and if your job depended on it, how would
 you go about acquiring the requisite knowledge and skills and where might you find needed information?
 
 I would use formal databases like Granta or talk to experienced engineers/machinists, and tear down existing torque wrenches. I'd also build and test prototypes, since hands-on testing shows things calculations can't.
 
-4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning
+4 ) As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
 
 Lifelong learning is important because tools, materials, and regulations constantly change. What I learn in school isn't necessarily all encompassing but learning the way to learn and adapt is important. I plan to keep learning in small steps and take on projects that challenge my problem solvign skills. I want to be able to find mentors and peers that can help me discuss, learn and work together to solve more problems.
