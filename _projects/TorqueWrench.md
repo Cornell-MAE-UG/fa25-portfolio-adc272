@@ -3,14 +3,14 @@ layout: project
 title: Torque Wrench
 description: "Mechanics of Material: Creating a Torque Wrench"
 technologies: Autodesk Fusion, Ansys
-image: /assets/images/CounterFlowSetupPicture.jpg
+image: /assets/images/totDefTorqueF.png
 ---
 
 For Cornell's Engineering Mechanics of Materials class, we learned how materials deflected, failed and how they're strong. This project tested my ability to select strong and cheap materials to create a torque wrench. 
 
 This wrench has the goals of:<br>
 -maximizing the wrench handle deflection relative to the torque wrench head at the rated torque(at least one inch at the rated torque of 600 in-lbf) <br>
-<i>**Higher output will lead to more sensitivity and improve the usability of
+<i> **Higher output will lead to more sensitivity and improve the usability of
 the wrench </i>
 - The constraints are that the wrench must not fail due to static loading, crack
 growth or fatigue (fully reversed torque of T = ±600 in-lbf for 105 cycles) 
@@ -20,7 +20,7 @@ growth or fatigue (fully reversed torque of T = ±600 in-lbf for 105 cycles)
 
 
 ---
-
+**Baseline FEM Analysis**
 <b>MATLAB Hand Calc [maximum normal stress (anywhere) and deflection of the load point]</b>
 
 ![MATLAB worksheet displaying handwritten-style equations and numerical calculations for maximum normal stress and load-point deflection of a torque wrench]({{ "/assets/images/MatMatlabHandCalcMat.png" | relative_url }}){: .center width="80%" }
@@ -40,9 +40,11 @@ differ significantly, why?
 The FEM peak stress (96.2 ksi in tension, −81.3 ksi in compression) is much higher than the hand calculation (35.56 ksi) because of the stress concentration at the drive/bar junction, which beam theory doesn't capture, while the bending stress away from the junction agrees with the hand value.
 
 2. How do the FEM and hand calculated displacements compare? If they differ, why?
-The FEM deflection (0.4667 in) is about 11% higher than the hand calculation (0.421 in) because the FEM includes the flexibility of the drive and the bar root, while the hand calc assumes a perfectly rigid clamp at the root of an ideal cantilever.
----
 
+The FEM deflection (0.4667 in) is about 11% higher than the hand calculation (0.421 in) because the FEM includes the flexibility of the drive and the bar root, while the hand calc assumes a perfectly rigid clamp at the root of an ideal cantilever.
+
+---
+**Improved Design**
 <b>Images of CAD model </b>
 ![CAD Dimensions]({{ "/assets/images/totCAD.png" | relative_url }}){: .center width="80%"}
 ![CAD Dimensions]({{ "/assets/images/dimF.png" | relative_url }}){: .center width="80%"}
@@ -82,6 +84,7 @@ Corrosion Resistance: Good (Granta says Not Susceptible)
 <b>Reflection</b>
 1. What other environmental, economic, safety or aesthetic factors would you consider in
 a design that you were going to manufacture and sell?
+
 I'd consider some factors like:
 - environmentalal impact of making and disposing of wrench
 - mass manufacturing cost at volume
@@ -89,14 +92,17 @@ I'd consider some factors like:
 
 2. What additional information, knowledge and skills would you need to acquire to fully
 design, cost and manufacture such a torque wrench?
+
 I'd need to learn the calibration and accuracy standards for torque wrenches, how to manufacture and finish the parts, how to cost them at volume, and how to test the wrench for fatigue and accuracy in real use.
 
 
 3. Beyond Google searching and AI queries, and if your job depended on it, how would
 you go about acquiring the requisite knowledge and skills and where might you find needed information?
+
 I would use formal databases like Granta or talk to experienced engineers/machinists, and tear down existing torque wrenches. I'd also build and test prototypes, since hands-on testing shows things calculations can't.
 
 4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
+
 Lifelong learning is important because tools, materials, and regulations constantly change. What I learn in school isn't necessarily all encompassing but learning the way to learn and adapt is important. I plan to keep learning in small steps and take on projects that challenge my problem solvign skills. I want to be able to find mentors and peers that can help me discuss, learn and work together to solve more problems.
 
