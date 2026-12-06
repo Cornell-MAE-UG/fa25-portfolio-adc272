@@ -89,6 +89,7 @@ Relevant Mechanical properties:
 ---
 ---
 <b>Reflection</b>
+
 1 ) What other environmental, economic, safety or aesthetic factors would you consider in
 a design that you were going to manufacture and sell?
 
