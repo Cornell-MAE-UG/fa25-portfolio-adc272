@@ -39,7 +39,7 @@ differ significantly, why?
 
 The FEM peak stress (96.2 ksi in tension, −81.3 ksi in compression) is much higher than the hand calculation (35.56 ksi) because of the stress concentration at the drive/bar junction, which beam theory doesn't capture, while the bending stress away from the junction agrees with the hand value.
 
-2 )How do the FEM and hand calculated displacements compare? If they differ, why?
+2 ) How do the FEM and hand calculated displacements compare? If they differ, why?
 
 The FEM deflection (0.4667 in) is about 11% higher than the hand calculation (0.421 in) because the FEM includes the flexibility of the drive and the bar root, while the hand calc assumes a perfectly rigid clamp at the root of an ideal cantilever.
 
@@ -52,9 +52,9 @@ The FEM deflection (0.4667 in) is about 11% higher than the hand calculation (0.
 <br>
 ![CAD Dimensions]({{ "/assets/images/dimF.png" | relative_url }}){: .center width="80%"}
 
-L = 28 in
-h = 0.60 in
-b = 0.75 in;    
+L = 28 in<br>
+h = 0.60 in<br>
+b = 0.75 in<br>    
 
 Material used: 6061-Aluminum
 Relevant Mechanical properties:
