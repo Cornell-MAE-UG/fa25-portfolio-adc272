@@ -72,17 +72,17 @@ Relevant Mechanical properties:
 ![ANSYS final displacement contour plot comparing a deformed torque wrench in blue-to-red color with the outlined undeformed wrench shape against a neutral model background]({{ "/assets/images/totDefTorqueF.png" | relative_url }}){: .center width="80%" }
 
 <b>Summary of the results from FEM calculation </b>
-
-Maximum normal stress: 64.619 psi
-Load point deflection: 1.4075 in
+![Max Stress]({{ "/assets/images/maxFF.png" | relative_url }}){: .center width="80%" }
+- Maximum normal stress: 12.762 ksi
+- Load point deflection: 1.4075 in
 
 <b>Design</b>
 
-Weight: 1.23 lbs (Light)
-Cost: $1.69 (Unit Price is Cheap)
-Recyclability: Good (Recycle + Functional Recycle)
-Machinability: Good (For Metal cold forming, hot forming, press forming, deep drawing and weldability)
-Corrosion Resistance: Good (Granta says Not Susceptible)
+- Weight: 1.23 lbs (Light)
+- Cost: $1.69 (Unit Price is Cheap)
+- Recyclability: Good (Recycle + Functional Recycle)
+- Machinability: Good (For Metal cold forming, hot forming, press forming, deep drawing and weldability)
+- Corrosion Resistance: Good (Granta says Not Susceptible)
 
 ![Hand Calc]({{ "/assets/images/TestPassedF.png" | relative_url }}){: .center width="80%" }
 
