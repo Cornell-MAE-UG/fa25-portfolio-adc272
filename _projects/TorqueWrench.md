@@ -33,6 +33,7 @@ growth or fatigue (fully reversed torque of T = ±600 in-lbf for 105 cycles)
 
 --- 
 <b>Analysis</b>
+<br>
 1 ) How do the FEM and hand calculated maximum normal stresses compare? If they
 differ significantly, why?
 
@@ -89,7 +90,7 @@ Relevant Mechanical properties:
 ---
 ---
 <b>Reflection</b>
-
+<br>
 1 ) What other environmental, economic, safety or aesthetic factors would you consider in
 a design that you were going to manufacture and sell?
 
